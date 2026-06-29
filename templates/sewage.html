@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بلاغات الصرف الصحي | سوريا 2026</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<div class="container mt-5 p-4 bg-white shadow rounded" style="max-width: 800px;">
+    <a href="{{ url_for('index') }}" class="mb-3 d-block text-decoration-none">← العودة للرئيسية</a>
+    
+    <h2 class="text-center mb-4">نظام بلاغات أعطال الصرف الصحي</h2>
+
+    <!-- النموذج يرسل البيانات إلى المسار /sewage في الباك إند -->
+    <form action="/sewage" method="POST" enctype="multipart/form-data">
+        <div class="mb-3">
+            <label class="form-label">الاسم الثلاثي</label>
+            <input type="text" name="name" class="form-control" placeholder="أدخل اسمك الكامل..." required>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">نوع العطل</label>
+            <select name="damage_type" class="form-select">
+                <option value="1">انسداد خطوط الصرف الرئيسية</option>
+                <option value="2">طفح مياه الصرف في الشارع</option>
+                <option value="3">كسر أو فقدان غطاء المنهول</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">موقع العطل</label>
+            <input type="text" name="location" class="form-control" placeholder="اسم المنطقة أو الشارع...">
+        </div>
+        <button type="submit" class="btn btn-success w-100 py-2">إرسال البلاغ الذكي ✈</button>
+    </form>
+</div>
+
+</body>
+</html>

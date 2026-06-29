@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تم إرسال البلاغ بنجاح | SYRIA DIGITAL</title>
+    <style>
+        :root {
+            --primary-color: #0a4d3f; /* الأخضر الغامق المعتمد */
+            --accent-gold: #cca43b;  /* الذهبي */
+            --bg-body: #f4f7f6;     /* خلفية الموقع الفاتحة */
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background-color: var(--bg-body);
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .success-card {
+            background-color: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border: 1px solid #e0e0e0;
+            width: 100%;
+            max-width: 500px;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .icon-circle {
+            width: 80px;
+            height: 80px;
+            background-color: rgba(10, 77, 63, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px auto;
+            border: 2px solid var(--primary-color);
+        }
+
+        .icon-circle span {
+            font-size: 40px;
+            color: var(--primary-color);
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 22px;
+            margin: 0 0 15px 0;
+            font-weight: 700;
+        }
+
+        p {
+            color: #666;
+            font-size: 15px;
+            margin: 0 0 30px 0;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .btn {
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: block;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            border: 1px solid var(--primary-color);
+        }
+
+        .btn-primary:hover {
+            background-color: #083d32;
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary-color);
+            border: 1px solid var(--primary-color);
+        }
+
+        .btn-secondary:hover {
+            background-color: rgba(10, 77, 63, 0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="success-card">
+        <div class="icon-circle">
+            <span>✓</span>
+        </div>
+        <h1>شكراً لك! تم استلام بلاغك بنجاح</h1>
+        <p>لقد تم توثيق طلبك في سجلاتنا، وسيقوم الفريق المختص بالمتابعة الفورية.</p>
+        
+        <div class="btn-group">
+            <a href="{{ url_for('streetwatch') }}" class="btn btn-primary">🔄 تقديم بلاغ عن عطل آخر</a>
+            <a href="{{ url_for('index') }}" class="btn btn-secondary">🏠 العودة للقائمة الرئيسية</a>
+        </div>
+    </div>
+
+</body>
+</html>
